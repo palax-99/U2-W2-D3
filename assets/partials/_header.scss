@@ -1,0 +1,33 @@
+nav {
+  display: flex;
+  background-color: $bg-hero;
+  justify-content: space-between;
+  align-items: center;
+  img {
+    width: 80px;
+    height: 80px;
+    margin-left: 5em;
+  }
+  ul {
+    display: flex;
+    padding: 2rem;
+  }
+  li {
+    padding: 0.5rem;
+  }
+  a {
+    text-decoration: none;
+    color: white;
+  }
+}
+section {
+  background-color: $bg-hero;
+  div {
+    margin: 0 5em;
+    display: flex;
+    flex-direction: column;
+  }
+  h2 {
+    @include big-title;
+  }
+}
